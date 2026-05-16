@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    @apply bg-[#fff8fa] text-[#2b2b2b];
+  }
+
+  .dark {
+    @apply bg-gray-900 text-white;
+  }
+
+  body {
+    @apply font-sans antialiased;
+  }
+}
+
